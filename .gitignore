@@ -1,0 +1,7 @@
+# Vagrant runtime state
+.vagrant/
+
+# VirtualBox disk and log files
+*.vdi
+*.vmdk
+*.log
