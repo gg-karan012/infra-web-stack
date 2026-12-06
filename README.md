@@ -9,8 +9,6 @@ using Vagrant and VirtualBox.
 
 The environment consists of two virtual machines:
 
-
-
 1. Web Node
    - Hosts the web application.
    - Handles incoming HTTP requests.
@@ -20,7 +18,6 @@ The environment consists of two virtual machines:
    - Hosts the database service.
    - Stores and manages application data.
    - Provides database connectivity to the web node.
-
 
 ## Infrastructure
 
@@ -34,7 +31,6 @@ The environment consists of two virtual machines:
 - main: Stable and production-ready infrastructure.
 - develop: Active development and integration.
 - staging: Pre-production testing and validation.
-
 
 ## Project Goal
 
